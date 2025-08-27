@@ -1,0 +1,16 @@
+# Ignore Go binary files
+*.exe
+*.out
+
+# Ignore build/cache folders
+/bin/
+/pkg/
+
+# Ignore vendor (dependencies)
+/vendor/
+
+# Ignore editor/OS files
+.vscode/
+.idea/
+*.swp
+*.DS_Store
